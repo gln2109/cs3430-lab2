@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <title>WebAudio Keyboard</title>
+</head>
+
+<body style="font-family: arial">
+    <h1 id="header" style="transition: color 0.2s">WebAudio Keyboard</h1>
+
+    <hr><label for="waveform">Waveform: </label>
+    <select id="waveform">
+        <option value='sine'>Sine</option>
+        <option value='sawtooth'>Sawtooth</option>
+        <option value='square'>Square</option>
+        <option value='triangle'>Triangle</option>
+    </select>
+
+    <br><label for="synth">Synthesis: </label>
+    <select id="synth">
+        <option value='AS'>Additive</option>
+        <option value='AM'>AM</option>
+        <option value='FM'>FM</option>
+        <option value='NO'>None</option>
+    </select>
+
+    <hr><label for="num_parts"># Partials: </label>
+    <input type="range" min="1" max="10" value="3" class="slider" id="num_parts">
+    <span class="sliderValue" data-scale="1" data-unit="">0</span>
+
+    <br><label for="mod_freq">Modulator Frequency: </label>
+    <input type="range" min="1" max="30" value="10" class="slider" id="mod_freq" disabled>
+    <span class="sliderValue" data-scale="10" data-unit="Hz">0</span>
+
+    <hr><label for="attack">Attack: </label>
+    <input type="range" min="1" max="10" value="2" class="slider" id="attack">
+    <span class="sliderValue" data-scale="0.05" data-unit="s">0</span>
+
+    <br><label for="decay">Decay: </label>
+    <input type="range" min="1" max="20" value="8" class="slider" id="decay">
+    <span class="sliderValue" data-scale="0.05" data-unit="s">0</span>
+
+    <br><label for="sustain">Sustain: </label>
+    <input type="range" min="1" max="8" value="3" class="slider" id="sustain">
+    <span class="sliderValue" data-scale="0.1" data-unit="s">0</span>
+
+    <br><label for="release">Release: </label>
+    <input type="range" min="1" max="40" value="12" class="slider" id="release">
+    <span class="sliderValue" data-scale="0.1" data-unit="s">0</span>
+
+    <hr><span>Notes Playing: </span>
+    <span id="notes"></span>
+</body>
+
+<script src="main.js"></script>
+
+</html>
