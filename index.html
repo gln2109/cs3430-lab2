@@ -33,6 +33,13 @@
     <input type="range" min="1" max="30" value="10" class="slider" id="mod_freq" disabled>
     <span class="sliderValue" data-scale="10" data-unit="Hz">0</span>
 
+    <br><label for="lfo">Enable LFO (FM): </label>
+    <input type="checkbox" id="lfo" disabled>
+
+    <br><label for="lfo_freq">LFO Frequency: </label>
+    <input type="range" min="1" max="10" value="6" class="slider" id="lfo_freq" disabled>
+    <span class="sliderValue" data-scale="0.25" data-unit="Hz">0</span>
+
     <hr><label for="attack">Attack: </label>
     <input type="range" min="1" max="10" value="2" class="slider" id="attack">
     <span class="sliderValue" data-scale="0.05" data-unit="s">0</span>
@@ -43,10 +50,10 @@
 
     <br><label for="sustain">Sustain: </label>
     <input type="range" min="1" max="8" value="3" class="slider" id="sustain">
-    <span class="sliderValue" data-scale="0.1" data-unit="s">0</span>
+    <span class="sliderValue" data-scale="0.1" data-unit="">0</span>
 
     <br><label for="release">Release: </label>
-    <input type="range" min="1" max="40" value="12" class="slider" id="release">
+    <input type="range" min="1" max="40" value="10" class="slider" id="release">
     <span class="sliderValue" data-scale="0.1" data-unit="s">0</span>
 
     <hr><span>Notes Playing: </span>
